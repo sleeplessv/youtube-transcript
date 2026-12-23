@@ -1,7 +1,6 @@
 ---
 name: yt-transcript
 description: Fetch the transcript of a YouTube video from the command line. Use when a prompt carries a YouTube URL or an 11-character video ID and asks for the transcript, the captions, what was said in the video, a summary of the video, a caption track in a particular language, or a translated transcript.
-disable-model-invocation: true
 ---
 
 # yt-transcript
