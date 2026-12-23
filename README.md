@@ -91,4 +91,4 @@ and not the other fails the suite. The same manifest renders `skills/yt-transcri
 and another test fails when that committed copy is stale. Run `./scripts/package-skill.sh`
 to regenerate it and rebuild the Claude Desktop zip.
 
-Requires Python 3.10 or newer.
+Requires Python 3.11 or newer.

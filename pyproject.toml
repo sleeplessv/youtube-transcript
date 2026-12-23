@@ -3,9 +3,9 @@ name = "youtube-transcript"
 version = "0.2.0"
 description = "Fetch transcripts from YouTube videos, from a CLI built for agents to drive."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
-    "youtube-transcript-api>=1.2.0",
+    "youtube-transcript-api>=1.2.6",
 ]
 
 [project.scripts]
@@ -20,7 +20,7 @@ packages = ["src/youtube_transcript"]
 
 [dependency-groups]
 dev = [
-    "pytest>=8.0",
+    "pytest>=9.2.0",
 ]
 
 [tool.pytest.ini_options]
